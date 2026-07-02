@@ -1,5 +1,5 @@
 let player = {
-    name: "Per",
+    name: "Crodify",
     chips: 200
 }
 
